@@ -1,0 +1,5 @@
+{
+  "name": "Stefan-Boltzmann Dynamics Visualizer",
+  "description": "An interactive physics laboratory for exploring the Stefan-Boltzmann law, featuring real-time Mermaid process diagrams, T⁴ power curves, and AI-driven scientific insights.",
+  "requestFramePermissions": []
+}
